@@ -1,0 +1,21 @@
+CoprimeThreeAP
+Copyright 2026 Chris Heddon for the original work and local adaptations.
+
+The 783 Lean files under CoprimeThreeAP/Proof/OAI/ incorporate material
+from OpenAI's openai/math library, copyright 2026 OpenAI, licensed under
+the Apache License, Version 2.0.
+
+Upstream repository  https://github.com/openai/math
+Upstream commit      d8a83e95f2784780115951f4e26343f0de305676
+
+The port consists of 173 pruned subsets and 610 modified files. Changes
+include local imports, selection of proofs for height comparisons, and
+eight additional lemmas in NumberTheory/Beal/Cyclic/FiberNumbers.lean
+for explicit numerical bounds. The distribution also renames internal
+helper identifiers, revises comments and proves the positivity of a
+matrix via a stacked Gram matrix in Calibration/MoveCosts.lean.
+
+APACHE_PROVENANCE.json lists the file paths relative to the OAI directory
+and names all eight added lemmas. The upstream license is reproduced in
+CoprimeThreeAP/Proof/OAI/LICENSE. Individual files retain their additional
+author and copyright notices.

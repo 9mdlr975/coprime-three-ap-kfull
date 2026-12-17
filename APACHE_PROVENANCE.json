@@ -1,0 +1,3281 @@
+{
+  "upstream_url": "https://github.com/openai/math",
+  "path_root": "CoprimeThreeAP/Proof/OAI/",
+  "upstream_repo": "openai-math",
+  "upstream_commit": "d8a83e95f2784780115951f4e26343f0de305676",
+  "upstream_license": "Apache-2.0",
+  "total_ported_files": 783,
+  "identical_body_count": 0,
+  "pruned_subset_count": 173,
+  "modified_count": 610,
+  "local_only_count": 0,
+  "fibernumbers_added_decls": [
+    "invRoot",
+    "log_compare",
+    "log_eight",
+    "log_four",
+    "scores",
+    "squareWeight",
+    "valid_four_five",
+    "valid_six_full"
+  ],
+  "modified_files": [
+    {
+      "path": "Combinatorics/WeakComposition.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ABC/LogRootDiscriminant.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/ABC/Witt/Vec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Angle.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Angular.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Branch.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Conservation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Coordinate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Existence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Floor.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Gauss.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Laws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Measure.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Newton.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Query.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/RadialBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Recovery.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Regular.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/ResidueLabels.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/SeedBasic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/SeedTest.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Shears.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Slice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Slot.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Universality.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Weak.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/WeightedPowers.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose/Zoom.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Bose.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Calibrate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Calibrated.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Fee.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/LatticeApproximation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/MarkerBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Move.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/MoveBounds.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/MoveCosts.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Polar.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/PolarProof.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/PolarRow.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Primed.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/PrimedEval.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/State.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/StateBounds.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/StateIdentities.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Sweep.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepBookkeeping.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepDefinitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepDither.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepInstantiate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepNoise.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepPrime.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepProtocol.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepReduction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepSetup.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/SweepTag.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/Taper.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperAuxPlace.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperCollect.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperCrop.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperDefinitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperHarvest.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperRamp.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperReadings.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperReserve.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TaperThermal.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeClose.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeDefinitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeFrame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeMove.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreePrice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeSelect.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Calibration/TreeValidity.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/AtSite.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Back.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Concentration.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Convexity.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Costs.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Deficit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Entropy.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Family.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Frame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Hold.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Limit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Mix.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Ordinary.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/PriceModel.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Projection.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Rear.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Sector.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Separation.lean",
+      "added_decls": [],
+      "removed_decls": 2
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Shear.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Slide.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Tap.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone/Wire.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cone.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cut.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Bridge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeCyclicFrame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeFrame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeInterpolate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeMetric.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/BridgeStability.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Cover.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Directions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/FiberGlobal.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/FiberLocal.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/FiberNumbers.lean",
+      "added_decls": [
+        "invRoot",
+        "log_compare",
+        "log_eight",
+        "log_four",
+        "scores",
+        "squareWeight",
+        "valid_four_five",
+        "valid_six_full"
+      ],
+      "removed_decls": 4
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Gain.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Global.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalBridge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalEstimate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalInactive.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalNearest.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalRoot.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/LocalWitness.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Cyclic/Score.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Action.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Block.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/DegreeBound.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Determinant.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Exposed.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/ExposedDeterminant.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Gain.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Interpolation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Multinomial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/OrdinaryDeterminant.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Penalty.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Rear.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Segre.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/SingularValues.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Span.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Tensor.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Degree/Transfer.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Frobenius.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Arch.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/BatchArch.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Box.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Coefficients.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/ConstantTensors.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Core.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Descent.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Diagonal.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Dominance.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Existence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Extend.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Generic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Integral.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Interpolate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Lift.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Limit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/MeanFormula.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Mirror.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Monomial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/PolynomialFormula.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Power.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/PriceAt.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Sign.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/System.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/TensorTrials.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Trial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Valid.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Gauss/Zoom.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Aligned.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Bridge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Clear.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Coefficients.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Cover.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Curved.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Envelope.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Extraction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/FlagOverlap.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Folding.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Frame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Frobenius.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/FullRank.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Gate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/JetLaws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Leaf.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/LocalJets.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Lower.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Lowering.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Mark.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Optimization.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/OverlapDescent.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/OverlapMeet.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Requests.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Savings.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Separation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Sweep.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Taper.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/JetBounds/Tile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Base.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/BuildProfile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/FontaineBase.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/FontaineDual.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/FontaineWitt.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/LateGhost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Lower.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Main.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Over.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Peel.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Place.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/PrismConstruction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/PrismLift.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/PrismSeparation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/PrismTensor.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Project.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/StageRings.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/Tap.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/WittGerm.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/WittScale.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets/WittView.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Jets.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/LocalModel/Construction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Mean/Refine.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Mean/Regular.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Mean/Solve.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Auxiliary.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Balance.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Coercive.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Cooling.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/DenominatorCost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Denominators.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Gap.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/LocalBoxes.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Minkowski.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Periods.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/RowRealization.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Rule.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Star.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Syntax.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Tile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution/Transmission.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/NeutralSubstitution.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Packet/Full.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Packet.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Cost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Empirical.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Loss.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Penalty.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/PowerSensors.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Torus.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Trial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PowerPrice/Zoom.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Contour.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Desmooth.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Disk.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/ErrorTerm.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Inversion.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Laplace.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Main.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Right.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/PrimeEstimate/Strip.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Attachment.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Constructors.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Decoupling.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Definitions.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Frames.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Identities.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Occurrence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeAngular.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeBasic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeComplete.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeLinear.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbePort.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbePull.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeRestriction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeShift.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeSplice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ProbeValuation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/RawProbes.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/RawProducts.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadBridge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadEvaluation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadFresh.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadProduct.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadSplit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadTap.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ReadTapBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Residue.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/ResidueBound.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/SaturationChart.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/SaturationDiamond.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/SaturationSamples.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Sector.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Series.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/SeriesProducts.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Shift.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/TapMatrix.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ProbeCalculus/Validity.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Band.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Covers.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Definitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Existence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Hinge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductBinary.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductFrobenius.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductLocalize.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductSeparation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductTransfer.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ProductUnary.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Raster.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterBasic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterComplete.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterDensity.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterExpression.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterInterpolation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterInverse.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/RasterLaws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Rules.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Saturation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/Shape.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ZoomApply.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ZoomBasic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ZoomSaturation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Profile/ZoomScale.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Rate/Ladder.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Rate/Upper.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Residue/Norm.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Residue.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel/Construction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel/ProfileRealization.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel/Rate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel/Series.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel/Val.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/ScaledModel.lean",
+      "added_decls": [],
+      "removed_decls": 2
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Box.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Casting.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Definitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Extension.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Interpolation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Site.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Sweep.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/SweepBasis.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/SweepDefinitions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/SweepPrice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/SweepRaise.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/SweepRecover.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SectorTap/Tile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Bonus.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Coefficients.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Comparison.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Content.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Grid.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Labels.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Laws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Mesh.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Period.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Read.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Thermal.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Trial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre/Twin.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Segre.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Account.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/BaseReading.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Baseline.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Bounded.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Bracket.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Combine.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Curve.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Depth.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Formula.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/FormulaLimit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Lift.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Listening.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Main.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Measure.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/NoiseCost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/NoiseProfile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Noises.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/PageCost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Parts.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Phase.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Port.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/PowerSensors.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Raise.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Read.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Readings.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Reduction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Regions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Seed.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Send.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Signals.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Slots.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/TapList.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/TapRead.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Toll.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Sensor/Trajectory.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Spectral.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Comparison.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/CostBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Discriminant.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Evaluation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Exchange.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/GlobalEstimate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Inequality.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Local.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/MarkerError.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Markers.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/PrimeErrors.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Reserve.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Setup.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/ShallowMarkers.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/Test.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/TotalCost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/SpectralBound/WarmComparisons.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Weighted.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/WeightedSum.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Algebra.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Core.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Cross.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Gradient.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Laws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Low.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Prefixes.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Pure.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Reduction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Result.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Setup.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Shape.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Sphere.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/Width/Step.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Candidate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Existence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Factors.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Frame.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Grid.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Price.lean",
+      "added_decls": [],
+      "removed_decls": 3
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/ProtocolBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Read.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Reduce.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Sees.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Solo.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Standard.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/System.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Beal/WindowPrice/Unmask.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Balance.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Fee.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Main.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Near.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Page.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Quote.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/RMS.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Beal/WindowProtocol/Transmit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Arch.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/BlockRestrictions.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Defs.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Descent.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Direct.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Close.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Cost.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Extract.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Hull.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Minorant.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Relay.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Score.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Wire.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Global.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Amp.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/ArchOnly.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Arithmetic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Close.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Obstruction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Spec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/HeightProfile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/IRes.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Convex.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Coupling.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Cut.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Exterior.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Joint/Split.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Limit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/ProductFormula.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Sampling.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Soft.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/Sum.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/ExtendedRiemannHypothesis/Price/TensorHeight.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Arith/Geometry/Minima.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Arith/Geometry/Transfer.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Arith/Geometry/Transference.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Arith/Place/FixedEmbedding.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Basic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Basic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Displacement.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Plane.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Amplification.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Comparison.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Defect.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Existence.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Expansion.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Local.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Obstruction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Plane.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Signs.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Span.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/UniformBounds.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorPrice/Extension.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorPrice/Labels.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorPrice/Mask.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/ThermalPrice/CompactSelection.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Schanuel/ThermalPrice/Eigenvector.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/GaussianAbsolute.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/PowerSpan.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/SpectralBooks/Energy.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/SpectralBooks/Extraction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/SpectralBooks/Fermion.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/SpectralBooks/Rigidity.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Shared/SpectralBooks/Sector.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Clip.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DSLLift.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Disk.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskCable.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskEuler.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskRouting.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/DiskWindow.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Final.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarKnit.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarProject.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarReplace.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/GrammarZipper.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Host.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Jobs.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/MesoSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchCrossing.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchCut.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchInitial.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchLocal.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchNetwork.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PatchUncross.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseABus.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseAWeave.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBRows.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorBlock.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorConstruction.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorDecision.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorProgress.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorRound.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SeparatorTree.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SocketCharge.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/Soup.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Diagonal/SoupCalculus.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Dual/Separation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Flat/Geometry.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Flat/Mask.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Layout.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Price/Power.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Price.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/AmplifierSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/AmplifyPrice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/BlockSpec.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/Final.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/Grid.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/Labels.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/Routes.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/Table.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/TablePush.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Robust/TargetPrice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Tropical/Block.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Tropical/Laws.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Tropical/Object.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/Tropical/Simulation.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/Comparison.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/Crossing.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/Defs.lean",
+      "added_decls": [],
+      "removed_decls": 1
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/Kirsz.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/LogPrice.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "NumberTheory/Transcendence/Tensor/WireGeometry/Realize.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    },
+    {
+      "path": "SetTheory/CountableIncompleteness.lean",
+      "added_decls": [],
+      "removed_decls": 0
+    }
+  ],
+  "pruned_subset_files": [
+    "NumberTheory/ABC/Witt/Basic.lean",
+    "NumberTheory/ABC/Witt/Eval.lean",
+    "NumberTheory/ABC/Witt/Shape.lean",
+    "NumberTheory/Beal/Angle/Small.lean",
+    "NumberTheory/Beal/Asymptotic/Iteration.lean",
+    "NumberTheory/Beal/Asymptotic.lean",
+    "NumberTheory/Beal/Band.lean",
+    "NumberTheory/Beal/Bose/Cost.lean",
+    "NumberTheory/Beal/Cone/Batch.lean",
+    "NumberTheory/Beal/Cone/Body.lean",
+    "NumberTheory/Beal/Cone/Environment.lean",
+    "NumberTheory/Beal/Cone/Geometry.lean",
+    "NumberTheory/Beal/Cone/Leg.lean",
+    "NumberTheory/Beal/Cone/Price.lean",
+    "NumberTheory/Beal/Cyclic/Local.lean",
+    "NumberTheory/Beal/Cyclic/PrimeSum.lean",
+    "NumberTheory/Beal/Cyclic/Shape.lean",
+    "NumberTheory/Beal/Degree/LegSum.lean",
+    "NumberTheory/Beal/Degree/Power.lean",
+    "NumberTheory/Beal/Degree/PowerBody.lean",
+    "NumberTheory/Beal/Gauss/Calm.lean",
+    "NumberTheory/Beal/Gauss/LocalModel.lean",
+    "NumberTheory/Beal/Gauss/Scale.lean",
+    "NumberTheory/Beal/JetBounds/BoundedProbes.lean",
+    "NumberTheory/Beal/JetBounds/Descent.lean",
+    "NumberTheory/Beal/JetBounds/Jet.lean",
+    "NumberTheory/Beal/JetBounds/MarkerReadings.lean",
+    "NumberTheory/Beal/JetBounds/Strip.lean",
+    "NumberTheory/Beal/Jets/Algebra.lean",
+    "NumberTheory/Beal/Jets/Cast.lean",
+    "NumberTheory/Beal/Jets/Prism.lean",
+    "NumberTheory/Beal/Jets/Valuation.lean",
+    "NumberTheory/Beal/LocalModel.lean",
+    "NumberTheory/Beal/Mean/Basic.lean",
+    "NumberTheory/Beal/Packet/Bounds.lean",
+    "NumberTheory/Beal/Packet/Laws.lean",
+    "NumberTheory/Beal/Packet/Sees.lean",
+    "NumberTheory/Beal/PrimitiveSum.lean",
+    "NumberTheory/Beal/ProbeCalculus/Context.lean",
+    "NumberTheory/Beal/ProbeCalculus/FreeProbes.lean",
+    "NumberTheory/Beal/ProbeCalculus/Pack.lean",
+    "NumberTheory/Beal/ProbeCalculus/Partition.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeDefect.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeDisplacement.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeElementary.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeFocus.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeLattice.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeMasks.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbePack.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeProducts.lean",
+    "NumberTheory/Beal/ProbeCalculus/ProbeTap.lean",
+    "NumberTheory/Beal/ProbeCalculus/Push.lean",
+    "NumberTheory/Beal/ProbeCalculus/Raise.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadBounds.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadComap.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadInterpolation.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadLogic.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadModel.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadPack.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadRaise.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadRealization.lean",
+    "NumberTheory/Beal/ProbeCalculus/ReadingLaws.lean",
+    "NumberTheory/Beal/ProbeCalculus/SaturationAssignments.lean",
+    "NumberTheory/Beal/ProbeCalculus/SaturationSupplies.lean",
+    "NumberTheory/Beal/ProbeCalculus/SaturationTransport.lean",
+    "NumberTheory/Beal/ProbeCalculus/SaturationTyping.lean",
+    "NumberTheory/Beal/ProbeCalculus/SaturationWorld.lean",
+    "NumberTheory/Beal/ProbeCalculus/TensorAction.lean",
+    "NumberTheory/Beal/ProbeCalculus/Tuples.lean",
+    "NumberTheory/Beal/Profile/Energy.lean",
+    "NumberTheory/Beal/Profile/Laws.lean",
+    "NumberTheory/Beal/Profile/LogHaar.lean",
+    "NumberTheory/Beal/Profile/Radial.lean",
+    "NumberTheory/Beal/Rate/Pair.lean",
+    "NumberTheory/Beal/Rate.lean",
+    "NumberTheory/Beal/ScaledModel/Padic.lean",
+    "NumberTheory/Beal/ScaledModel/ProfileClosure.lean",
+    "NumberTheory/Beal/SectorTap/Basic.lean",
+    "NumberTheory/Beal/SectorTap/Exact.lean",
+    "NumberTheory/Beal/SectorTap.lean",
+    "NumberTheory/Beal/Segre/Roof.lean",
+    "NumberTheory/Beal/Sensor/Multiplexing.lean",
+    "NumberTheory/Beal/Spectral/Basic.lean",
+    "NumberTheory/Beal/WindowPrice/CostReduction.lean",
+    "NumberTheory/Beal/WindowPrice/Local.lean",
+    "NumberTheory/Beal/WindowPrice/Mix.lean",
+    "NumberTheory/Beal/WindowPrice/Recession.lean",
+    "NumberTheory/Beal/WindowPrice/Test.lean",
+    "NumberTheory/Beal/WindowPrice/TestPrice.lean",
+    "NumberTheory/Beal/WindowPrice/Transfer.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/Basic.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/FlexTopology.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/IResAPI.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/Movement.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/Restrict.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/API.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/Basic.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/Defs.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/Expansion.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/Pure.lean",
+    "NumberTheory/ExtendedRiemannHypothesis/Price/View/Push.lean",
+    "NumberTheory/Transcendence/AffineSol.lean",
+    "NumberTheory/Transcendence/Arith/Adelic/Defs.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Basic.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Defs.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Det.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Exact.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/NF.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/NFLaws.lean",
+    "NumberTheory/Transcendence/Arith/Gauge/Operations.lean",
+    "NumberTheory/Transcendence/Arith/Geometry/Count.lean",
+    "NumberTheory/Transcendence/Arith/Geometry/MinimaBasic.lean",
+    "NumberTheory/Transcendence/Arith/Local/Adic.lean",
+    "NumberTheory/Transcendence/Arith/Local/Basic.lean",
+    "NumberTheory/Transcendence/Arith/Place/Approx.lean",
+    "NumberTheory/Transcendence/Arith/Place/Below.lean",
+    "NumberTheory/Transcendence/Arith/Place/Budget.lean",
+    "NumberTheory/Transcendence/Arith/Place/Defs.lean",
+    "NumberTheory/Transcendence/Arith/Place/Padic.lean",
+    "NumberTheory/Transcendence/Arith/Place/Product.lean",
+    "NumberTheory/Transcendence/Arith/Place/RelativeLemmas.lean",
+    "NumberTheory/Transcendence/Arith/Place/Value.lean",
+    "NumberTheory/Transcendence/Curves/Cover/IsChange.lean",
+    "NumberTheory/Transcendence/Curves/Cover/Splitting.lean",
+    "NumberTheory/Transcendence/MatrixApprox/Defs.lean",
+    "NumberTheory/Transcendence/MatrixApprox/PiKronecker.lean",
+    "NumberTheory/Transcendence/PeriodRelations/Score/Basic.lean",
+    "NumberTheory/Transcendence/PeriodRelations/Score/Sectors.lean",
+    "NumberTheory/Transcendence/Schanuel/CAT/Basic.lean",
+    "NumberTheory/Transcendence/Schanuel/Cube/Grid.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorHeight/Powers.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorPrice/Composition.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorPrice/Duality.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean",
+    "NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean",
+    "NumberTheory/Transcendence/Schanuel/ThermalPrice/Defs.lean",
+    "NumberTheory/Transcendence/Schanuel/ThermalPrice/Height.lean",
+    "NumberTheory/Transcendence/Schanuel/ThermalPrice/Move.lean",
+    "NumberTheory/Transcendence/Schanuel/ThermalPrice/Operator.lean",
+    "NumberTheory/Transcendence/Shared/Batcher.lean",
+    "NumberTheory/Transcendence/Shared/Compound.lean",
+    "NumberTheory/Transcendence/Shared/MvPolynomial/Coefficient.lean",
+    "NumberTheory/Transcendence/Shared/MvPolynomial/Support.lean",
+    "NumberTheory/Transcendence/Shared/PolyAction/Basic.lean",
+    "NumberTheory/Transcendence/Shared/PolyAction/Defs.lean",
+    "NumberTheory/Transcendence/Shared/Smooth.lean",
+    "NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean",
+    "NumberTheory/Transcendence/Shared/SpectralBooks/Wick.lean",
+    "NumberTheory/Transcendence/Shared/ZariskiCurve.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/DSLLogic.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/DiskBasic.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/GrammarSocket.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/Map.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/Near.lean",
+    "NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean",
+    "NumberTheory/Transcendence/Tensor/Dual/Symmetric.lean",
+    "NumberTheory/Transcendence/Tensor/Flat/Defs.lean",
+    "NumberTheory/Transcendence/Tensor/Flat/Profile.lean",
+    "NumberTheory/Transcendence/Tensor/Flat/Upgrade.lean",
+    "NumberTheory/Transcendence/Tensor/Layout/Basic.lean",
+    "NumberTheory/Transcendence/Tensor/Layout/Restrictions.lean",
+    "NumberTheory/Transcendence/Tensor/Price/Basic.lean",
+    "NumberTheory/Transcendence/Tensor/Price/Sums.lean",
+    "NumberTheory/Transcendence/Tensor/Price/Width.lean",
+    "NumberTheory/Transcendence/Tensor/Robust/Spec.lean",
+    "NumberTheory/Transcendence/Tensor/Tropical/Separation.lean",
+    "NumberTheory/Transcendence/Tensor/Tropical/Trajectory.lean"
+  ],
+  "identical_body_files": [],
+  "local_only_files": [],
+  "distribution_changes": {
+    "scope": "Counts and declaration deltas describe the original port. This distribution updates local imports throughout and makes the following further edits within the modified files.",
+    "helper_renames": [
+      "NumberTheory/Beal/NeutralSubstitution/Auxiliary.lean",
+      "NumberTheory/Beal/NeutralSubstitution/Coercive.lean",
+      "NumberTheory/Beal/NeutralSubstitution/LocalBoxes.lean",
+      "NumberTheory/Beal/NeutralSubstitution/Star.lean",
+      "NumberTheory/Beal/NeutralSubstitution/Transmission.lean",
+      "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean",
+      "NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean"
+    ],
+    "matrix_positivity_proof": [
+      "NumberTheory/Beal/Calibration/MoveCosts.lean"
+    ],
+    "comment_revisions": [
+      "NumberTheory/Beal/ScaledModel/ProfileRealization.lean",
+      "NumberTheory/ExtendedRiemannHypothesis/Price/Height/Spec.lean",
+      "NumberTheory/Transcendence/Shared/SpectralBooks/Fermion.lean",
+      "NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean"
+    ]
+  }
+}
